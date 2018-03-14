@@ -47,6 +47,8 @@ Si vous créez d'autres containers ils seront placés dans le même réseau par 
 Vous pouvez arrêter un container grâce à la commande : `$ docker container kill host-a`
 Vous pouvez le relancer avec : `$ docker container restart host-a`
 
+Pour supprimer un container : `$ docker container rm host-a`
+
 ## 3. Les réseaux avec Docker
 
 Dans cette partie notre objectif sera d'émuler des réseaux. Nous sommes capable de mettre en place un seul réseau (containers avec bridge docker0). Cependant nous ne pouvons pas spécifier sa topologie. Il serait plus intéressant de pouvoir émuler plusieurs sous-réseaux et de les interconnecter.
