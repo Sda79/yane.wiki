@@ -13,7 +13,7 @@ Cependant pour diverses raisons (esthétiques, pratiques) vous pourriez avoir be
 L'option `-s` devrait toujours être présente si vous manipulez plusieurs sessions en parallèle.
 Ainsi utiliser 10 fois de suite la simple commande `# yane` lancera 10 sessions du même réseau.
 
-Nous souhaitons maintenant avoir accès à la console de `host-a` de la session 1234. L'option `-c <HOST_NAME>` permet l'ouverture d'une console sur un hôte. Il nous suffit alors de la combiner avec l'option `-s <SESSION_ID>`: `# yane -s 1234 -c host-a`.
+Nous souhaitons maintenant avoir accès à la console `host-a` de la session 1234. L'option `-c <HOST_NAME>` permet l'ouverture d'une console sur un hôte. Il nous suffit alors de la combiner avec l'option `-s <SESSION_ID>`: `# yane -s 1234 -c host-a`.
 
 ## Fonctionnement des sessions
 
