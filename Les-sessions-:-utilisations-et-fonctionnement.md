@@ -14,4 +14,4 @@ Je souhaite maintenant avoir accès à la console de `host-a` de la session 1234
 
 ## Fonctionnement des sessions
 
-L'identifiant de session est stocké dans la variable SESSION_ID. Cette variable est globale. Elle est donc accessible dans tous les modules, toutes les fonctions de yane. Cette variable est définie dans le fichier [yane](https://github.com/SylvainDaste/yane/blob/master/yane#L750-785)
+L'identifiant de session est stocké dans la variable SESSION_ID. Cette variable est globale. Elle est donc accessible dans tous les modules, toutes les fonctions de yane. Cette variable est définie dans le fichier [yane](https://github.com/SylvainDaste/yane/blob/55d5fc0c7cc6bee119800693a1961c50378b9e3a/yane#L750-L785)
