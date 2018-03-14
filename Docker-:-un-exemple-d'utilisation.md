@@ -1,6 +1,6 @@
-Exemple de réseau Docker :
-==========================
-Cet exemple explique comment docker peut permettre la mise en place d'un réseau. Ici seul docker est utilisé (pas de yane ;)). Cependant il peut vous permettre de comprendre comment _yane_ intègre docker. Le même exemple réalisé avec yane se trouve sous `YANE/examples/docker-1`.
+# Exemple de réseau Docker :
+
+Cet exemple explique comment Docker peut permettre la mise en place d'un réseau. Ici seulement Docker est utilisé (pas de yane ;-)). Cependant il peut vous permettre de comprendre comment yane intègre docker quant bien même il ne le réalise pas exactement de la même façon. Le but de cet exemple est de vous familiariser avec Docker et de mettre en pratique ce que nous avons vu précédemment. Le même exemple réalisé avec yane se trouve [ici](https://github.com/SylvainDaste/yane/tree/908937b3e405379cf55557eb002b8f3bf9692d9c/examples/docker-1).
 
 **Script :** le script _TutorielDoubleBridgeDocker.sh_ correspond et permet de lancer cet example.
 
