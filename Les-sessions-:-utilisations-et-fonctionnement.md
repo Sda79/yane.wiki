@@ -1,7 +1,7 @@
 # Les sessions
 
 Une session est une instance de yane. Cela signifie qu'un réseau peut être émulé plusieurs fois en même temps. Chaque session est représentée par un indentifiant unique. Cet identifiant permet de différencier des hôtes qui auraient le même nom mais qui ne seraient pas dans la même session.
-Grâce aux sessions vous pouvez travailler sur deux réseaux identiques mais y simuler deux utilisations différentes. Les sessions ont pour but de pouvoir confronter des modèles. Ou simplement de parallèliser vos expériences. 
+Grâce aux sessions vous pouvez travailler sur deux réseaux identiques mais y simuler deux utilisations différentes. Les sessions ont pour but de pouvoir confronter des modèles ou de simplement de parallèliser vos expériences. 
 
 ## Comment utiliser les sessions ?
 
