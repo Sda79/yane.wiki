@@ -68,3 +68,5 @@ Dans le cas ou il y a plusieurs sessions :
 ```
 # yane -s <SESSION-ID> -c <HOST_NAME> 
 ```
+## Ajouter une option
+
