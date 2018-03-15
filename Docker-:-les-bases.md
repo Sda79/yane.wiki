@@ -70,15 +70,10 @@ Je ne vais citer que les options utilisées par yane :
 |OPTIONS 		|USAGE
 |---------------|-----------------------------------------------------------------------------------|
 |`-i`			| Permet de garder l'entrée standard ouverte même si le conteneur n'est pas attaché |
-|---------------|-----------------------------------------------------------------------------------|
 |`-t`			| Alloue un [pseudo TTY]()															|
-|---------------|-----------------------------------------------------------------------------------|
 |`--name`		| Assigne un nom au conteneur 														|
-|---------------|-----------------------------------------------------------------------------------|
 |`--hostname`	| Défini l'host name du conteneur                                                   |
-|---------------|-----------------------------------------------------------------------------------|
 |`--privileged`	| Donne des privilèges étendus                                                      |
-|---------------|-----------------------------------------------------------------------------------|
 |`--network`	| Connecte le conteneur au réseau (`none` pour le connecter à aucun réseau)         |
 
 Les options `-i`, `-t` combinnées permettent lorsque le conteneur est attaché d'avoir accès à un terminal.
