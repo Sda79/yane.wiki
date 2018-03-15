@@ -1,5 +1,3 @@
-# Bases de Docker
-
 Yane permet d'utiliser plusieurs technologies de virtualisation. L'une des plus connues est Docker. Docker permet de virtualiser facilement différents systèmes d'exploitation. L'avantage et la différence de Docker par rapport aux namespaces est de pouvoir virtualiser l'hôte et ainsi de séparer l'intégralité du système de fichier.
 
 Pour pouvoir émuler un réseau Docker vous devez d'abord [l'installer](http://docs.docker.com/engine/installation/). Nous utiliserons ici la version communautaire de Docker 17.12.1-ce. La commande `docker version` nous donne la version de votre Docker.
@@ -76,7 +74,7 @@ Je ne vais citer que les options utilisées par yane :
 |`--privileged`	| Donne des privilèges étendus                                                      |
 |`--network`	| Connecte le conteneur au réseau (`none` pour le connecter à aucun réseau)         |
 
-Les options `-i`, `-t` combinnées permettent lorsque le conteneur est attaché d'avoir accès à un terminal.
+Les options `-i`, `-t` combinées, permettent lorsque le conteneur est attaché, d'avoir accès à un terminal.
 
 #### Exemple :
 
@@ -96,7 +94,7 @@ Pour lancer un conteneur :
 # docker container start [OPTIONS] <CONTAINER>
 ```
 
-Yane n'utilise aucunes options particulière avec `docker start`.
+Yane n'utilise aucunes options particulières avec `docker start`.
 
 Pour créer et lancer un conteneur :
 ```
@@ -107,7 +105,7 @@ Les options de `docker container run` sont globalement celles de `docker contain
 
 ### docker container exec :
 
-Une fois un conteneur lancé. Pour executer une commande dans ce conteneur :
+Une fois un conteneur lancé. Pour executer une commande dans celui-ci :
 
 ```
 # docker container exec <CONTAINER> <CMD>
@@ -132,7 +130,7 @@ Pour arrêter un conteneur :
 
 La différence entre `kill` et `stop` est que kill ne sauvegardera pas l'état actuel du conteneur, contrairement à stop.
 
-**Remarque :** yane utilise `kill` principalement par souci de rapidité.
+**Remarque :** yane utilise `kill` principalement pour sa rapidité.
 
 ### docker container rm :
 
@@ -170,21 +168,43 @@ Pour attacher la console d'un conteneur à notre terminal :
 # docker attach <CONTAINER>
 ```
 
-## Les réseaux avec Docker :
+## Les réseaux :
 
-Dans cette partie notre objectif sera d'émuler des réseaux. Nous sommes capable de mettre en place un seul réseau (containers avec bridge docker0). Cependant nous ne pouvons pas spécifier sa topologie. Il serait plus intéressant de pouvoir émuler plusieurs sous-réseaux et de les interconnecter.
+Par défaut lorsqu'un conteneur est lancé il est relié au pont `docker0`. Ces réseaux sont manipulable par docker avec les commandes suivantes.
 
-Pour cela Docker possède une fonctionnalité toute faite : `$ docker network` :
-* Vous pouvez visualiser les réseaux docker déjà présent grâce à : `$ docker network ls`.
-* Vous pouvez connecter un container à un réseau grâce à la commande : `$ docker network connect my_network host-a`. En réalité cela revient à ajouter une interface à notre container. Docker va de lui même ajouter une adresse IP.
-* Vous pouvez déconnecter un container d'un réseau grâce à la commande : `$ docker network disconnet my_network host-a`. Cela revient à supprimer une interface de notre container.
-* Vous pouvez créer d'autres réseaux grâce à la commande : `$ docker network create --gateway=10.0.0.1 --subnet=10.0.0.0/16 my_network`. Par défaut ce réseau repose sur un driver de type bridge. Ceci signifie que Docker créer un bridge où tous les containers connectés à ce réseau y seront reliés. Il existe d'autres drivers fournis par Docker, nous n'en parlerons pas ici.
+* Vous pouvez visualiser les réseaux Docker : 
+```
+$ docker network ls
+```
 
-**Remarque**: un container peut être connecté à plusieurs réseaux on peut donc créer des routeurs !
+* Vous pouvez connecter un conteneur à un réseau : 
+```
+$ docker network connect <NETWORK> <CONTAINER>
+```
+
+* Vous pouvez déconnecter un conteneur : 
+```
+$ docker network disconnet my_network host-a
+```
+
+* Vous pouvez créer d'autres réseaux : 
+```
+$ docker network create [OPTIONS] my_network
+```
+
+Malheureusement `docker network` gène le fonctionnement de yane. Pour éviter ça Docker possède un type de réseau particulier : `none`.
+
+#### Exemple :
+
+Pour créer un conteneur qui ne sera pas rattacher au pont `docker0` :
+```
+# docker create -it --privileged --name host-b --net br0 alpine
+```
 
 ## 4. Et maintenant ?
 
-Avec yane nous utilisons Docker d'une autre manière qu'ici. Pour une meilleure idée de notre utilisation de docker avec yane je vous invite à aller voir le fichier : [ExempleDockerNamespace.md](./ExempleDockerNamespace.md).
+Pour un exemple complet d'une utilisation de Docker voir [ici]().
+Pour une meilleure idée de notre utilisation de docker avec yane je vous invite à aller voir le fichier : [ExempleDockerNamespace.md](./ExempleDockerNamespace.md).
 Vous pourrez découvrir comment yane interconnecte un docker avec un namespace.
 
 Vous pouvez également aller voir le fichier [ExempleDocker1.md](./ExempleDocker1.md) pour un exemple d'un réseau plus complexe avec docker (Docker uniquement).
