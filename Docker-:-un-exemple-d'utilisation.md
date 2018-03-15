@@ -105,11 +105,11 @@ La stationC appartient déjà au réseau 192.168.1.0/24 mais pas à 192.168.2.0/
 		$ docker exec stationX ip route add 192.168.1.0/24 via 192.168.2.10
 ```
 
-# Qu'est ce que yane réutilise de cet exemple pour intégrer Docker ?
+# Qu'est-ce que yane réutilise de cet exemple pour intégrer Docker ?
 
 Cette question est importante. Yane doit pouvoir faire communiquer des technologies de virtualisation différentes. Par exemple les netns doivent pouvoir être en capacités de communiquer avec un conteneur Docker. Par conséquent les commandes `# docker network` ne sont pas envisageables pour configurer les conteneurs Docker. En revanche yane utilise exactement la même technique qu'ici pour créer puis booter les stations.
 
-Pour comprendre le fonctionnement de yane pour mettre en place des liens entre netns et conteneurs Docker il faut lire la page : [Netns et Docker]()
+Pour comprendre comment yane met en place des liens entre netns et conteneurs Docker il faut lire la page : [Netns et Docker]()
 
 # Script
 
