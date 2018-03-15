@@ -8,7 +8,7 @@ Cet exemple explique comment Docker peut permettre la mise en place d'un réseau
 
 ## Détails de la configuration souhaitée :
 
-![Réseau simple de machines docker](./reseau_simple_1.jpg "Réseau simple de machine docker")
+![Réseau simple de machines docker](https://github.com/SylvainDaste/yane/blob/908937b3e405379cf55557eb002b8f3bf9692d9c/Doc/Docker/reseau_simple_1.jpg "Réseau simple de machine docker")
 
 **Sous réseau br0 :** 192.168.1.0/24
 
