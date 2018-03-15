@@ -10,13 +10,13 @@ Si vous souhaitez plus d'informations sur Docker :
 * [forums](https://forums.docker.com/)
 * Un (bref) man de docker existe !
 
-## Les images
+## Les images :
 
 L'équivalent des hôtes dans yane sont des conteneurs dans Docker. Les conteneurs ne sortent pas de nulle part ! Ils sont construit à partir d'images. Avec Docker vous pouvez avoir accès à une multitude d'images différentes (ubuntu, debian, mysql, quagga, apache, etc...). Il existe des images "de base" (ubuntu, alpine, debian,...) à partir desquelles on peut construire des images plus élaborées en y ajoutant des packages, des fichiers de configurations, etc. En plus de cela le [dockerhub](https://hub.docker.com) permet à la communauté Docker de partager ces images. Grâce au DockerHub on peut réutiliser le travail d'un autre afin d'obtenir des images stables et testées par la communauté. 
 
 La construction d'images doit être maîtrisée pour utiliser yane avec Docker.
 
-### docker images / docker image ls
+### docker images / docker image ls :
 
 Ces deux commandes listent toutes les images que votre système a en local :
 
@@ -25,7 +25,7 @@ Ces deux commandes listent toutes les images que votre système a en local :
 # docker images ls
 ```
 
-### docker image pull
+### docker image pull :
 
 En vous balladant sur [DockerHub](https://hub.docker.com) vous avez reperé une image intérressante. Pour la télécharger en local :
 
@@ -33,13 +33,13 @@ En vous balladant sur [DockerHub](https://hub.docker.com) vous avez reperé une 
 # docker image pull <REPOSITORY>:<TAG>
 ```
 
-#### Exemple
+#### Exemple :
 
 ```
 # docker image pull python:3.5
 ```
 
-### docker image build
+### docker image build :
 
 Cette commande permet de construire une nouvelle image à partir d'un fichier [Dockerfile](Docker: les Images).
 
@@ -47,7 +47,7 @@ Cette commande permet de construire une nouvelle image à partir d'un fichier [D
 # docker image build --tag <TAG> <DIR>
 ```
 
-#### Exemple
+#### Exemple :
 
 ```Bash
 root@Fracassse:~/wiki-docker/images # ls -l
@@ -56,9 +56,9 @@ total 8,0K
 root@Fracassse:~/wiki-docker/images # docker image build --tag exemple .
 ```
 
-## Les conteneurs (container)
+## Les conteneurs (container) :
 
-### docker container create
+### docker container create :
 
 Pour créer un conteneur à partir d'une image mais ne pas le lancer :
 ```
@@ -78,7 +78,7 @@ Je ne vais citer que les options utilisées par yane :
 
 Les options `-i`, `-t` combinnées permettent lorsque le conteneur est attaché d'avoir accès à un terminal.
 
-#### Exemple
+#### Exemple :
 
 Créer un conteneur nommé host-a, "attachable", avec des privilèges, à partir de la dernière image alpine :
 ```
@@ -88,7 +88,7 @@ root@Fracassse:~/wiki-docker # docker container create -it --name host-a --privi
 
 **Remarque :** Cette commande va effectuer un `pull` si il ne trouve pas l'image en local.
 
-### docker container run / docker container start
+### docker container run / docker container start :
 
 Pour lancer un conteneur :
 
@@ -105,7 +105,7 @@ Pour créer et lancer un conteneur :
 
 Les options de `docker container run` sont globalement celles de `docker container create` et de `docker container start` combinées.
 
-### docker container exec
+### docker container exec :
 
 Une fois un conteneur lancé. Pour executer une commande dans ce conteneur :
 
@@ -113,7 +113,7 @@ Une fois un conteneur lancé. Pour executer une commande dans ce conteneur :
 # docker container exec <CONTAINER> <CMD>
 ```
 
-#### Exemple
+#### Exemple :
 
 Afficher les interfaces du conteneur `host-a` :
 ```
@@ -122,7 +122,7 @@ root@Fracassse:~/wiki-docker # docker container exec host-a ip link show
     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
 ```
 
-### docker container stop / docker container kill
+### docker container stop / docker container kill :
 
 Pour arrêter un conteneur :
 ```
@@ -134,14 +134,14 @@ La différence entre `kill` et `stop` est que kill ne sauvegardera pas l'état a
 
 **Remarque :** yane utilise `kill` principalement par souci de rapidité.
 
-### docker container rm 
+### docker container rm :
 
 Pour supprimer un conteneur :
 ```
-# docker rm <CONTAINER>
+# docker container rm <CONTAINER>
 ```
 
-### docker container ls
+### docker container ls :
 
 Pour lister tous les conteneurs actifs :
 ```
@@ -163,14 +163,14 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 a96b2cfb571b        alpine              "/bin/sh"           11 seconds ago      Up 9 seconds                            host-a
 ```
 
-### docker container attach
+### docker container attach :
 
 Pour attacher la console d'un conteneur à notre terminal :
 ```
 # docker attach <CONTAINER>
 ```
 
-## Les réseaux avec Docker
+## Les réseaux avec Docker :
 
 Dans cette partie notre objectif sera d'émuler des réseaux. Nous sommes capable de mettre en place un seul réseau (containers avec bridge docker0). Cependant nous ne pouvons pas spécifier sa topologie. Il serait plus intéressant de pouvoir émuler plusieurs sous-réseaux et de les interconnecter.
 
