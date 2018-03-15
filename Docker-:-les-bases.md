@@ -170,7 +170,7 @@ Pour attacher la console d'un conteneur à notre terminal :
 
 ## Les réseaux :
 
-Par défaut lorsqu'un conteneur est lancé il est relié au pont `docker0`. Ces réseaux sont manipulable par docker avec les commandes suivantes.
+Par défaut lorsqu'un conteneur est lancé il est relié au pont `docker0`. Ces réseaux sont manipulables par docker avec :
 
 * Vous pouvez visualiser les réseaux Docker : 
 ```

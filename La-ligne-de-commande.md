@@ -1,5 +1,3 @@
-# La ligne de commande avec Yane
-
 La ligne de commande de yane a plusieurs objectifs qui sont : lancer une session, stopper une session, lister les sessions, et enfin donner accès aux consoles et/ou terminaux d'une session.
 
 **Remarques :**
@@ -68,5 +66,3 @@ Dans le cas ou il y a plusieurs sessions :
 ```
 # yane -s <SESSION-ID> -c <HOST_NAME> 
 ```
-## Ajouter une option
-
