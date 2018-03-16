@@ -89,6 +89,8 @@ variable de type link).
 
 Certaines de vos simulations peuvent atteindre plusieurs dizaines de machines. Par conséquent ouvrir 30 xterm différents peut être très fatiguant. Yane vous offre plusieurs possibilités pour afficher vos machines grâce à la syntaxe du fichier yane.yml.
 
+**ATTENTION :** Aucune syntaxe, même `-all`, ne peut permettre d'obtenir la console d'un service. Vous devrez le faire manuellement avec `yane -s <SESSION_ID> -c <SERVICE_NAME>`. Pour plus d'imformations allez voir la page programmeurs section services.
+
 ### Syntaxe
 
 Dans le fichier `yane.yml` vous pouvez décrire la vue que vous désirez de façon précise pour chaque hôte grace à la balise `consoles` :
