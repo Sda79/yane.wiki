@@ -101,8 +101,6 @@ La commande en question sera typiquement lancée dans une console
 
 ## Ajout d'autres types de terminaux
 
-Avant de vous lancer dans l'écriture d'un nouveaux mode de console pour yane je vous invite à lire le [tutoriel programmeur](TutorielProgrammeur.md).
-
 ### Yane est modulaire, les consoles aussi.
 
 En effet pour construire un nouveaux mode de console vous devez comprendre que chaque mode de console est en réalité un sous module du module `yane_module_console`.
@@ -137,8 +135,6 @@ Cette fonction permet de supprimer les ressources spécifique de votre module. E
 
 ## Ajout d'autres services
 ### Yane est modulaire, les services aussi.
-
-Avant tout je vous invite à lire le tutoriel programeur pour yane [ici](./TutorielProgrammeur.md).
 
 Un service dans yane est un module qui implémente certaines fonctions définies dans [yane_module_services](../yane_module_services).
 Du point de vue du réseau yane **il doit être considéré comme un hôte**. Cependant, contrairement à un hôte il est directement connecté à la machine hôte (votre machine) via une interface virtuelle.
