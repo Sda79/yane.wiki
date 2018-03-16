@@ -21,7 +21,7 @@ La liste des hôtes est introduite par la ligne suivante
   hosts :
 ```
 
-Puis chaque hôte est défini par une entrée  telle que :
+Puis chaque hôte est défini par une entrée telle que :
 
 ```yaml
     -
@@ -182,13 +182,13 @@ consoles:
 
 Il existe actuellement 2 modes de consoles : `tmux` et `xterm`. Vous pouvez obtenir plus d'aide sur le fonctionnement de ces programmes : [tmux](https://tmux.github.io), [xterm](https://wiki.archlinux.org/index.php/Xterm).
 
-Si vous voulez ajouter d'autre mode de console je vous invite à regarder le [manuel console programmeur](ManuelProgrammmaurTerminaux.md).
+Si vous voulez ajouter d'autres modes de console je vous invite à regarder le [manuel console programmeur](ManuelProgrammmaurTerminaux.md).
 
 ## Les services
 Un exemple d'utilisation de services peut être observé [ici](../examples/dnsmasq-1).
 Dans yane les services permettent de fournir internet, dns, dhcp, aux différentes machines.
 Dans sa version actuelle yane ne fourni qu'un seul type de services : `dnsmasq`. Celui-ci est cependant capable de fournir dns et dhcp à votre réseau yane.
-Pour ajouter un service à votre réseau vous devez spécifier dans votre fichier `yane.yml` plusieurs paramètres (tous obligatoire) :
+Pour ajouter un service à votre réseau vous devez spécifier dans votre fichier `yane.yml` plusieurs paramètres (tous obligatoires) :
 * name
 
   permet de donner un nom à votre service. Par exemple :
