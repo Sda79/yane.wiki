@@ -1,5 +1,3 @@
-# Exemple d'un réseau Docker :
-
 Cet exemple explique comment Docker peut permettre la mise en place d'un réseau. Ici seulement Docker est utilisé (pas de yane ;-)). Cependant il peut vous permettre de comprendre comment yane intègre Docker quand bien même il ne le réalise pas exactement de la même façon. Le but de cet exemple est de vous familiariser avec Docker et de mettre en pratique ce que nous avons vu précédemment. Le même exemple réalisé avec yane se trouve [ici](https://github.com/SylvainDaste/yane/tree/908937b3e405379cf55557eb002b8f3bf9692d9c/examples/docker-1).
 
 **Script :** à la fin de cette page vous trouverez un script récapitulant les différentes commandes vu ici.
